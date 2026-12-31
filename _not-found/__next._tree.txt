@@ -1,4 +1,5 @@
-:HL["/Fortune-Partners-FD-Journey-site/_next/static/chunks/3pti1zo33laj3.css","style"]
+:HL["/Fortune-Partners-FD-Journey-site/_next/static/chunks/1hrexwp24dbpy.css","style"]
+:HL["/Fortune-Partners-FD-Journey-site/_next/static/chunks/0heio1rf_hev6.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"qPp5JKqLRPJFoNvW9wDlg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"soBOOJOQ-OaLGfsupO2eT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
